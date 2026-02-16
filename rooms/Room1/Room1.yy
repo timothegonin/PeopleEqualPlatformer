@@ -32,8 +32,8 @@
   ],
   "name":"Room1",
   "parent":{
-    "name":"PeopleEqualPlatformer",
-    "path":"PeopleEqualPlatformer.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
